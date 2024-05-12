@@ -1,11 +1,25 @@
+import React from "react";
+import Login from "./pages/login/login";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import Register from "./pages/register/register";
+import ForgotPassword from "./pages/forgot-password/forgotPassword";
+import PageNotFound from "./pages/page-not-found/pageNotFound";
 
-function App() {
-
+const App = () => {
   return (
     <>
-      <div>Heelo World</div>
-    </>
-  )
-}
+      <BrowserRouter>
+        <Routes>
+          <Route path="/" element={<Login />} />
+          <Route path="/login" element={<Login />} />
+          <Route path="/register" element={<Register />} />
+          <Route path="/forgot-password" element={<ForgotPassword />} />
+          <Route path="/*" element={<PageNotFound />} />
 
-export default App
+        </Routes>
+      </BrowserRouter>
+    </>
+  );
+};
+
+export default App;
