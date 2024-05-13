@@ -3,6 +3,7 @@ import Login from "./pages/login/login";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Register from "./pages/register/register";
 import ForgotPassword from "./pages/forgot-password/forgotPassword";
+import CreatePassword from "./pages/create-password/createPassword";
 import PageNotFound from "./pages/page-not-found/pageNotFound";
 
 const App = () => {

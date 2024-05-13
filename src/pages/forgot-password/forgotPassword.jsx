@@ -30,26 +30,6 @@ const ForgotPassword = () => {
                     TailwindClasses={""}
                   />
                 </div>
-                <div>
-                  <InputField
-                    Label={"Password"}
-                    Type={"password"}
-                    Name={"password"}
-                    Id={"password"}
-                    Placeholder={"••••••••"}
-                    TailwindClasses={""}
-                  />
-                </div>
-                <div>
-                  <InputField
-                    Label={"Confirm Password"}
-                    Type={"confirmPassword"}
-                    Name={"confirmPassword"}
-                    Id={"confirmPassword"}
-                    Placeholder={"••••••••"}
-                    TailwindClasses={""}
-                  />
-                </div>
                 <div className="flex items-start">
                   <div className="flex items-center h-5">
                     <CheckboxField
@@ -61,7 +41,7 @@ const ForgotPassword = () => {
                   </div>
                   <div className="ml-3 text-sm">
                     <label
-                      for="terms"
+                      htmlFor="terms"
                       className="font-light text-gray-500 dark:text-gray-300"
                     >
                       I accept the{" "}

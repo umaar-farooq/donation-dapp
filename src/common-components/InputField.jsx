@@ -4,7 +4,7 @@ const InputField = ({ Label, Type, Name, Id, TailwindClasses, Placeholder }) => 
   return (
     <>
       <label
-        for={Id}
+        htmlFor={Id}
         className="block mb-2 text-sm font-medium text-gray-900 dark:text-white"
       >
         {Label}
