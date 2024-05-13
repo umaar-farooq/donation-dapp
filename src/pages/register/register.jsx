@@ -15,6 +15,10 @@ const Register = () => {
               <h1 className="text-xl font-bold leading-tight tracking-tight text-gray-900 md:text-2xl dark:text-white">
                 Create an account
               </h1>
+              <p className="font-light text-gray-500 dark:text-gray-400">
+                Let's get started! Please fill out the form below to create your
+                account.
+              </p>
               <form className="space-y-4 md:space-y-6" action="#">
                 <div>
                   <InputField
@@ -48,7 +52,12 @@ const Register = () => {
                 </div>
                 <div className="flex items-start">
                   <div className="flex items-center h-5">
-                    <CheckboxField Id={"terms"} Describedby={"terms"} Type={"checkbox"} TailwindClasses={""} />
+                    <CheckboxField
+                      Id={"terms"}
+                      Describedby={"terms"}
+                      Type={"checkbox"}
+                      TailwindClasses={""}
+                    />
                   </div>
                   <div className="ml-3 text-sm">
                     <label
